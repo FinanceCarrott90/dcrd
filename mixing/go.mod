@@ -1,6 +1,6 @@
 module github.com/decred/dcrd/mixing
 
-go 1.24.0
+go 1.25.0
 
 require (
 	decred.org/cspp/v2 v2.4.0
@@ -17,7 +17,7 @@ require (
 	github.com/decred/dcrd/txscript/v4 v4.1.2
 	github.com/decred/dcrd/wire v1.7.1
 	github.com/decred/slog v1.2.0
-	golang.org/x/crypto v0.45.0
+	golang.org/x/crypto v0.52.0
 	golang.org/x/sync v0.11.0
 )
 
@@ -28,6 +28,6 @@ require (
 	github.com/decred/dcrd/crypto/ripemd160 v1.0.2 // indirect
 	github.com/decred/dcrd/dcrec/edwards/v2 v2.0.4 // indirect
 	github.com/klauspost/cpuid/v2 v2.0.9 // indirect
-	golang.org/x/sys v0.38.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
 	lukechampine.com/blake3 v1.3.0 // indirect
 )
